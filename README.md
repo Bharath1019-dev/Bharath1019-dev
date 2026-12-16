@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**Bharath1019-dev/Bharath1019-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Bharath
 
-Here are some ideas to get you started:
+### AI & Data Science Student | Python Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Welcome to my GitHub profile!
+
+## About Me
+- 🎓 AI & Data Science Student
+- 💻 Python Developer
+- 🤖 Interested in AI, ML and Deep Learning
+- 🌐 Interested in Web Development
+- 🚀 Building Zoros Uniway startup
+
+## Skills
+- Python
+- HTML, CSS, JavaScript
+- SQL
+- Machine Learning
+- Deep Learning
+- Git & GitHub
+
+## My Projects
+- Zoros Uniway – Worker Booking Platform
+- Village Supermarket – Grocery Web Application
+
+## Connect With Me
+- GitHub: https://github.com/Bharath1019-dev
+- 
